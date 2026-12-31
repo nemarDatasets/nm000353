@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bonn intracranial EEG segments, sets C, D and E (Andrzejak et al. 2001)",
-  "description": "This dataset contains 300 single-channel intracranial EEG segments (23.6 s each, 173.61 Hz) from five epilepsy patients, drawn from the Bonn EEG data of Andrzejak et al. (2001). It includes sets C and D (seizure-free interictal recordings from the hippocampal formation of the opposite hemisphere and from the epileptogenic zone) and set E (ictal activity). The data are a lossless BIDS re-packaging of the original text files. Scalp EEG sets A and B are excluded, and segments are pooled under one pseudo-subject because the source does not map them to patients.",
-  "methods_description": "Segments were cut from continuous multichannel clinical recordings from the presurgical-diagnosis archive, after visual artifact inspection and a weak-stationarity check. Recordings used depth electrodes in the hippocampal formations and strip electrodes on the neocortex. All signals were acquired with a 128-channel amplifier using an average common reference, 12-bit digitization at 173.61 Hz, and 0.53-40 Hz band-pass filtering. The source text files were converted to BrainVision format without filtering, resampling or rescaling.",
+  "description": "Single-channel intracranial EEG segments (23.6 s each, 173.61 Hz) from five epilepsy patients, drawn from the Bonn dataset of Andrzejak et al. (2001). The release repackages sets C, D and E in iEEG-BIDS without any change to the samples. Sets C and D are seizure-free interval recordings from the hippocampal formation, opposite hemisphere and epileptogenic zone respectively. Set E contains ictal activity. The scalp EEG sets A and B are not included. The data support nonlinear time-series analysis and seizure-related brain-state studies.",
+  "methods_description": "Segments of 23.6 s were selected from continuous multichannel presurgical EEG recordings after visual artifact inspection and a weak-stationarity criterion. Depth electrodes were implanted in the hippocampal formations and strip electrodes on the lateral and basal neocortex. Signals were recorded with a 128-channel amplifier system using an average common reference. They were digitized at 12 bit and 173.61 Hz, with band-pass filtering at 0.53-40 Hz. The text files were converted losslessly to BrainVision format.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -62,10 +62,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
-      "term": "nonlinear time series analysis"
+      "term": "depth electrodes"
     },
     {
-      "term": "depth electrodes"
+      "term": "nonlinear time series analysis"
     }
   ],
   "related_identifiers": [
@@ -111,8 +111,7 @@
     ".txt",
     ".vhdr",
     ".vmrk",
-    ".yml",
     ".zip"
   ],
-  "source_hash": "6f8729a0dc03204fe4b5eaf7b4a7645bebcab82964db1918ee2ea9fa199697ba"
+  "source_hash": "58705a877c8d661031e6ac77b6a46f4a6e215431223f67f3f4c3bc1d6a424117"
 }
